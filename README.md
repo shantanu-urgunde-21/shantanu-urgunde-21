@@ -29,7 +29,7 @@ Third-year Mathematics & Computing undergrad at **IIT Goa**, building distribute
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/shantanu-urgunde-21/JerryCop"><strong>JerryCop</strong></a> · <code>Go</code><br/><br/>
-      Handwritten concurrent L7 reverse proxy in Go with longest-prefix routing, semaphore concurrency limiting, 64-shard per-IP token bucket, and 32 KB <code>sync.Pool</code> buffer reuse. Optional pluggable adaptive router (<code>pkg/bgp2c</code>) adds passive failover and bandit-guided P2C.<br/><br/>
+      Handwritten concurrent L7 reverse proxy in Go with longest-prefix routing, semaphore concurrency limiting, 64-shard per-IP token bucket, and 32 KB <code>sync.Pool</code> buffer reuse.<br/><br/>
       <sub><strong>~30k req/s</strong> (within 8% of NGINX, +30.7% vs Go stdlib) · <strong>14.8×</strong> speedup under latency skew</sub>
     </td>
     <td width="50%" valign="top">
