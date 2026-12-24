@@ -40,7 +40,7 @@ Third-year Mathematics & Computing undergrad at **IIT Goa**, building distribute
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/shantanu-urgunde-21/axioma"><strong>axioma</strong></a> · <code>Python</code> <code>NetworkX</code> <code>Hybrid RAG</code>code> <code>LanceDB</code><br/><br/>
+      <a href="https://github.com/shantanu-urgunde-21/axioma"><strong>axioma</strong></a> · <code>Python</code> <code>NetworkX</code> <code>Hybrid RAG</code> <code>LanceDB</code><br/><br/>
       Course-scoped math concept graph engine replacing flat PDF RAG with write-time DAG invariants, SHA-256 idempotency, and transactional cascade GC.<br/><br/>
       <sub><strong>91.7%</strong> Recall@5 vs 78.3% flat vector · 103.3 avg context tokens</sub>
     </td>
